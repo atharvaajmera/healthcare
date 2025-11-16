@@ -27,18 +27,12 @@ export default function SignUpForm({ state, action }: SignUpFormProps) {
     return (
       <div className="success-card">
         <h2>Your account has been succesfully created, check your email for verification.</h2>
-        {/* <p>{state.message}</p> */}
       </div>
     );
   }
 
   return (
     <Tabs defaultValue="patient" className="w-full max-w-md mx-auto">
-      {/* <TabsList className="grid w-full grid-cols-1">
-        <TabsTrigger value="patient" className="data-[state=active]:bg-[#0077b6] data-[state=active]:text-white data-[state=active]:shadow ">Patient</TabsTrigger>
-        {/* <TabsTrigger value="admin" className="data-[state=active]:bg-[#02c39a] data-[state=active]:text-white data-[state=active]:shadow">Admin</TabsTrigger> 
-      </TabsList> */}
-
       <TabsContent
         value="patient"
         className="flex items-center justify-center "
